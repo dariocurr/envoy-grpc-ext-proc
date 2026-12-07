@@ -37,5 +37,4 @@ repos:
       - id: gitleaks
 
 ci:
-  autoupdate_branch: dev
   autoupdate_commit_msg: ⬆ [pre-commit.ci] pre-commit autoupdate

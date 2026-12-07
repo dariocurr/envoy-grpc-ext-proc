@@ -1,4 +1,4 @@
-ca# envoy-grpc-ext-proc
+# envoy-grpc-ext-proc
 
 `envoy-grpc-ext-proc` provides client and server stubs for Envoy's
 [ext_proc](https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_proc_filter)
